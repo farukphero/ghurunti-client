@@ -366,7 +366,7 @@ const Train = () => {
                     />
                   </div>
                 </div>
-                {/* <div className={styles.formControl}>
+                <div className={styles.formControl}>
                   <div className={styles.uploadFile}>
                     {imageLoading ? (
                       <div>Uploading...</div>
@@ -395,7 +395,7 @@ const Train = () => {
                       multiple
                     />
                   </div>
-                </div> */}
+                </div>
                 <div className={styles.formControl}>
                   <div>
                     <ReactQuill
